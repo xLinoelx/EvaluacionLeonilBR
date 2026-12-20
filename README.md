@@ -2,6 +2,8 @@
 
 Automaticé dos casos de login y dos de búsqueda de libros con Java, Selenium, Cucumber y JUnit.
 
+Video de la ejecución: https://drive.google.com/file/d/1RXhy4qHasiLFPMgkvk8EBu7EyF0betfz/view?usp=sharing
+
 ## Casos de prueba
 
 - CP-01 — Login con credenciales incorrectas
